@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Daily Solar Generation (kWh)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.9858,
+  "mae": 260.31,
+  "rmse": 311.23,
+  "features": [
+    {
+      "name": "capacity_kw",
+      "label": "Capacity Kw",
+      "type": "number",
+      "min": 50,
+      "max": 2000
+    }
+  ],
+  "importances": [
+    {
+      "name": "capacity_kw",
+      "label": "Capacity Kw",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
